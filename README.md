@@ -18,7 +18,7 @@ Each case study documents a specific operational or analytical problem I solved 
 
 | Title | Focus Area | Key Result |
 |---|---|---|
-| [Cutting Delivery Route Planning Time by 85% with a Nearest Neighbor + 2-opt Algorithm](./Case_Study_-_How_I_Cut_Delivery_Planning_Time_by_85__Across_a_Regional_Field_Operation.pdf) | Logistics / Route Optimization | 1.5hr → 12–15min planning time, 10–15% distance reduction, 20% fuel cost reduction |
+| [Cutting Delivery Route Planning Time by 85% with a Nearest Neighbor + 2-opt Algorithm](https://github.com/dreasya/Case-Studies/blob/2aeb0f57eaab4241c0029b4454df00d77573fc8c/Case%20Study%201%20-%20How%20I%20Cut%20Delivery%20Planning%20Time%20by%2085%25%20Across%20a%20Regional%20Field%20Operation.pdf) | Logistics / Route Optimization | 1.5hr → 12–15min planning time, 10–15% distance reduction, 20% fuel cost reduction |
 
 *More case studies covering customer retention modeling, sales analytics, and forecasting systems coming soon.*
 
